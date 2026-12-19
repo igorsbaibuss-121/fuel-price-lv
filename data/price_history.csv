@@ -3169,3 +3169,10 @@ date,provider,fuel_type,price_min,price_avg,station_count
 2026-12-18,Virši,petrol_95,1.709,1.709,1.0
 2026-12-18,Virši,petrol_98,1.769,1.769,1.0
 2026-12-18,Virši,diesel,1.834,1.834,1.0
+2026-12-19,Circle K,petrol_95,1.574,1.574,85.0
+2026-12-19,Circle K,petrol_98,1.644,1.644,85.0
+2026-12-19,Circle K,diesel,1.799,1.799,85.0
+2026-12-19,Circle K,diesel_plus,1.931,1.931,85.0
+2026-12-19,Virši,petrol_95,1.657,1.657,1.0
+2026-12-19,Virši,petrol_98,1.727,1.727,1.0
+2026-12-19,Virši,diesel,1.817,1.817,1.0
